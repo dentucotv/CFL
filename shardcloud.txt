@@ -1,0 +1,6 @@
+DISPLAY_NAME=CAM Bot
+MAIN=main.py
+MEMORY=256
+VERSION=recommended
+LANGUAGE=python
+APPID=a02cdfd4-e462-4265-b0d1-51faf2ec142b
